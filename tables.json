@@ -1,0 +1,14 @@
+{
+  "support_costs": {
+    "title": "support costs by region",
+    "description": "support costs are quarterly costs for customer support by region",
+    "currency": "EUR",
+    "rows": {"north": {"q1": "10.10", "q2": "40.00"}, "south": {"q1": "20.20"}}
+  },
+  "training_budget": {
+    "title": "training budget by region",
+    "description": "budget for staff training courses and workshops",
+    "currency": "USD",
+    "rows": {"north": {"q1": "15.00"}, "south": {"q1": "15.00"}}
+  }
+}
